@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MNLife - 1.0",
+  "description": "MNLife is the world's most trusted digital investment platform. Invest securely and earn daily passive income with our AI-powered global network.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
